@@ -1,0 +1,8 @@
+{
+  "name": "ALMANDALI PERFUME & INCENSE",
+  "description": "المندلي للعطور والبخور — Luxury Oriental Perfumes, Oud, Bakhoor, Body & Hair Mists, and Gift Sets in Jordan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
